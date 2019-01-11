@@ -98,8 +98,7 @@ A `contextualization` _must_ be represented by :
 
 *   a `contextualizer id` which point to a specific contextualizer to use to perform the contextualization
 *   a list of resources ids
-*   a `target type` specifying if the contextualization refers to a section or to a resource
-*   a `target id` pointing to the section id or the resource id pointed by the contextualization
+*   a `section id` pointing to the section id pointed by the contextualization
 
 A contextualization _may_  also be represented by :
 
