@@ -1,1 +1,1 @@
-Welcome to the peritext-schemas wiki!
+Welcome to the peritext-schemas wiki! It is intended to document the model and principles of the data models to be used in the peritext ecosystem.
