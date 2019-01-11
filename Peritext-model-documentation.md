@@ -188,7 +188,7 @@ Please refer to [draft-js rawContent specification](https://draftjs.org/docs/api
 Relations between objects
 -------------------------
 
-\[schema\]
+![Peritext schema relations diagram](https://github.com/peritext/peritext-schemas/blob/master/peritext-schema-relations.png)
 
 Formalization of the model in a data format
 -------------------------------------------
