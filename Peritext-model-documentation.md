@@ -135,6 +135,7 @@ An `edition` _must_ be represented by :
     *   _must_ provide a `plan` property which describes the composition of the contents of the edition, depending on the template used by the edition (examples of plan items : front cover, sections contents, back cover, colophon,...)
     *   _must_ provide a `citation style` object to be used for bibliographic references, containing data formatted in `XML` format
     *   _must_ provide a `citation locale` object to be used for bibliographic references, containing data formatted in `CSL` format
+    *   _must_ provide a `style` object which provides production CSS rules to apply to the edition, and specifies if production-specific CSS rules should be added to template's default style or replace them
     *   _may_  provide a `template options` object which describe template-specific settings for the edition
     *   _may_  provide a `publication title` to substitute to the production title if the edition’s title should be different from the production’s title
     *   _may_  provide a `publication subtitle` to substitute to the production subtitle if the edition’s subtitle should be different from the production’s subtitle
