@@ -90,7 +90,7 @@ A “vega lite” `contextualizer` used to contextualize a “table” `resource
 
 #### Definition
 
-A `contextualization` is an object which describes the contextualization of a `resource` at a specific point of `contents`.
+A `contextualization` is an object which describes the contextualization of a `resource` at a specific point of `contents` according to a specific `contextualizer`.
 
 #### Composition
 
