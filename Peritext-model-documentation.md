@@ -104,7 +104,7 @@ A contextualization _may_  also be represented by :
 
 *   a specific `title`
 *   a specific `legend`
-*   a `visibility` dictionnary, describing for which types of editions the contextualization should be visible (e.g. ['screened', 'paged']
+*   a `visibility` dictionnary, describing for which types of editions the contextualization should be visible (e.g. ['screened', 'paged'])
 
 #### Examples
 
