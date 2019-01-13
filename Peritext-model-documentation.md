@@ -96,15 +96,15 @@ A `contextualization` is an object which describes the contextualization of a `r
 
 A `contextualization` _must_ be represented by :
 
-*   a `contextualizer id` which point to a specific contextualizer to use to perform the contextualization
-*   a list of resources ids
-*   a `section id` pointing to the section id pointed by the contextualization
+*   a `contextualizer id` which points to a specific contextualizer to use to perform the contextualization
+*   a `resource id` which point to a specific resource to contextualizer
+*   a `section id` pointing to the section id pointed by the contextualization (this is a redundant/conveniance property used for making contextualization-related computational operations more effective)
 
 A contextualization _may_  also be represented by :
 
 *   a specific `title`
 *   a specific `legend`
-*   a `visibility` dictionnary, describing for which types of editions the contextualization should be visible
+*   a `visibility` dictionnary, describing for which types of editions the contextualization should be visible (e.g. ['screened', 'paged']
 
 #### Examples
 
