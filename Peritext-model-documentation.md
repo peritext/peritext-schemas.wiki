@@ -47,7 +47,7 @@ A `section` object _must_ be represented by:
 
 #### Definition
 
-A `resource` represents a content object referring to an external element to be displayed in a `production`’s `editions`. It can describe such things as non-textual data such as images or videos, tables, web resources, code, or glossary-related elements.
+A `resource` represents a content object referring to an external element to be displayed in a `production`’s `editions`. It can describe such things as images or videos, tables, web resources, code, or glossary-related elements.
 
 #### Composition
 
