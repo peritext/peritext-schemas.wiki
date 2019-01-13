@@ -72,7 +72,7 @@ A `contextualizer` is a set of parameters that describes how a `resource` should
 A `contextualizer`:
 
 * _must_ be represented by a `type` property, which describes the type of form that should be given to contextualizations using it to contextualize a resource.
-* _may_  be represented by a `parameter` property, exposing fields that depend on the `contextualizer` type.
+* _may_  be represented by a `parameters` property, exposing fields that depend on the `contextualizer` type.
 
 #### Examples
 
