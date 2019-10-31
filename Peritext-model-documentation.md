@@ -18,36 +18,17 @@ A `production` object _must_ be represented by :
     *   a `subtitle`
     *   a list of `authors` which are a list of structured object containing a first name, a family name, a role (in the production making), and an affiliation
     *   an `abstract` to be used for indexation and display
-*   a dictionary of `sections` (see below)
-*   a native `order of sections` describing an ordered list of sections as represented for the section (note: this order can be altered at the level of a specific edition)
 *   a dictionary of `resources` (see below)
+*   a native `order of sections` describing an ordered list of resources (note: this order can be altered at the level of a specific edition)
 *   a dictionary of `contextualizers` (see below)
 *   a dictionary of `contextualizations` (see below)
 *   a dictionary of `editions` (see below)
-
-## `Section`
-
-#### Definition
-
-A `section` is a discrete and meaningful group of contents to be used in a `production`. Depending on editorial projects types, it can relate to a chapter, a part, a subsection, … they gather section-specific metadata, and a series of content objects.
-
-#### Composition
-
-A `section` object _must_ be represented by:
-
-* a `metadata` object constituted of:
-    *   a `title`
-    *   a `subtitle`
-    *   a list of `authors` which are a list of structured object containing a first name, a family name, a role (in the production making), and an affiliation
-*   a `contents` object representing the main contents of the section
-*   a `dictionary of note objects`, which _must_ provide a contents object and _may_  provide a specific note order to be displayed by outputs
-*   a `notes order` array, specifying in which order notes should be displayed
 
 ## `Resource`
 
 #### Definition
 
-A `resource` represents a content object referring to an external element to be displayed in a `production`’s `editions`. It can describe such things as images or videos, tables, web resources, code, or glossary-related elements.
+A `resource` represents a content object referring to an element to be displayed in a `production`’s `editions`. It can describe such things as images or videos, tables, web resources, code, or glossary-related elements. It can also be a plain "section" which displays contents. Each resource can have its own contents composed of blocks and notes.
 
 #### Composition
 
@@ -59,7 +40,7 @@ A `resource` _must_ be represented by :
     *   a `source` referring to the provenance of the resource
     *   a `publication date`
     *   a list of `authors` which are a list of structured object containing a first name, a family name, a role (in the production making), and an affiliation
-*   a `data` object representing the data of the resource, depending on resource type. Rich/heavy data properties (such as images data) _may_  refer to assets objects (see below)
+*   a `data` object representing the data of the resource, depending on resource type. Rich/heavy data properties (such as images data) _may_  refer to assets objects (see below). All data objects contain a `content` property which display a `contents` object, a `notes` dictionnary and a `notesOrder` array
 
 ## `Contextualizer`
 
